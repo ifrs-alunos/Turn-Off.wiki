@@ -44,8 +44,8 @@
  - Saída: -
 
 # [RF010] O usuário pode fazer comentários curtos sobre a obra em seu sistema
- - Entrada: No perfio do usuaria devera conter um texto drato o rema realizado
- - Comportamento:
+ - Entrada: No perfil do usuário deverá conter um texto sobre uma determinada obra
+ - Comportamento: Salva o texto
  - Saída:
 
 
