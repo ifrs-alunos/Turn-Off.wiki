@@ -48,7 +48,7 @@
  - Comportamento:
  - Saída:
 
-oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+
 
 
 # [RFN001] O sistema deve conseguir buscar filmes com o nome do principal ator
