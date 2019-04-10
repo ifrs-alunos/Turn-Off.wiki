@@ -29,9 +29,9 @@
  - Saída: O os favoritos devera estar já no perfil
 
 # [RF007] O sistema deverá permitir o usuário dar nota aos filmes
- - Entrada: 
- - Comportamento:
- - Saída:
+ - Entrada: O usuário dará uma nota de 1 a 5 para o filme
+ - Comportamento: O sistema salva essas notas e faz uma média das notas
+ - Saída: Nota ao lado do banner do filme
 
 # [RF008] O sistema deverá permitir pesquisa/busca pelo nome do filme
  - Entrada: Nome do filme deve ser pesquisado
@@ -39,9 +39,9 @@
  - Saída: O sistema fornece os possíveis filmes com aquele nome pesquisado
 
 # [RF009] O sistema deverá utilizar o mapa do Google Maps 
- - Entrada: 
- - Comportamento:
- - Saída:
+ - Entrada: -
+ - Comportamento: -
+ - Saída: -
 
 # [RF010] O usuário pode fazer comentários curtos sobre a obra em seu sistema
  - Entrada: No perfio do usuaria devera conter um texto drato o rema realizado
